@@ -1,0 +1,15 @@
+# Build artifacts
+.build/
+PerplexicaKernel/.build/
+DerivedData/
+*.swiftpm
+
+# Generated Xcode project — project.yml is the source of truth (run `xcodegen generate`)
+*.xcodeproj
+
+# Xcode user state
+xcuserdata/
+*.xcuserstate
+
+# macOS
+.DS_Store
